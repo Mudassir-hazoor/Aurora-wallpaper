@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720">
+  <rect width="1120" height="720" fill="#F5F6F9"/>
+  <rect x="16" y="16" width="208" height="688" rx="20" fill="#FFFFFF" stroke="#DDE1E8"/>
+  <text x="32" y="52" fill="#10131A" font-family="Segoe UI" font-size="20" font-weight="700">AURORA</text>
+  <rect x="32" y="76" width="176" height="44" rx="14" fill="#ECEEF3" stroke="#5B4BE0"/>
+  <text x="44" y="104" fill="#10131A" font-family="Segoe UI" font-size="14">Home</text>
+  <g fill="#586174" font-family="Segoe UI" font-size="14">
+    <text x="44" y="148">Library</text><text x="44" y="192">Editor</text>
+    <text x="44" y="236">Playlists</text><text x="44" y="280">Widgets</text>
+    <text x="44" y="324">Desktop</text><text x="44" y="368">Performance</text>
+    <text x="44" y="412">Settings</text>
+  </g>
+  <rect x="240" y="16" width="864" height="688" rx="20" fill="#FFFFFF" stroke="#DDE1E8"/>
+  <text x="264" y="60" fill="#10131A" font-family="Segoe UI" font-size="28" font-weight="700">Home</text>
+  <text x="264" y="92" fill="#586174" font-family="Segoe UI" font-size="14">Choose a wallpaper and control playback across every monitor.</text>
+  <rect x="264" y="120" width="540" height="360" rx="20" fill="#ECEEF3" stroke="#DDE1E8"/>
+  <text x="280" y="152" fill="#10131A" font-family="Segoe UI" font-size="16" font-weight="600">Monitor preview</text>
+  <rect x="280" y="168" width="508" height="250" rx="14" fill="url(#aurora-light)"/>
+  <text x="534" y="300" fill="#10131A" font-family="Segoe UI" font-size="40" font-weight="700" text-anchor="middle">Aurora</text>
+  <rect x="820" y="120" width="260" height="360" rx="20" fill="#ECEEF3" stroke="#DDE1E8"/>
+  <text x="836" y="152" fill="#10131A" font-family="Segoe UI" font-size="16" font-weight="600">Quick controls</text>
+  <defs><linearGradient id="aurora-light"><stop stop-color="#DCEBEE"/><stop offset=".55" stop-color="#C7D2F0"/><stop offset="1" stop-color="#BFB6FF"/></linearGradient></defs>
+</svg>

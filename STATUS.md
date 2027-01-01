@@ -19,4 +19,11 @@ M0: discovery and baseline
 
 ## Next step
 
-Complete M0 hardware questions, push the repository, and verify `Aurora-M0.exe` in CI.
+M1: build the complete design system and clickable settings shell.
+
+## M1 state
+
+- Slint settings shell added for all eight navigation surfaces.
+- Dark and light mockups added at 1120×720.
+- Live playback, monitor application and persistent settings remain M2/M4 work.
+- Local workspace validation is blocked by missing GNU DLL tooling; CI validates the MSVC build.

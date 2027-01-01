@@ -1,0 +1,222 @@
+export component AuroraApp inherits Window {
+    title: "Aurora";
+    width: 1120px;
+    height: 720px;
+    min-width: 960px;
+    min-height: 600px;
+    no-frame: false;
+
+    in-out property <bool> light-theme: false;
+    in-out property <int> selected-page: 0;
+
+    property <color> bg: light-theme ? #F5F6F9 : #0B0D12;
+    property <color> surface: light-theme ? #FFFFFF : #12151C;
+    property <color> raised: light-theme ? #ECEEF3 : #1A1F29;
+    property <color> line: light-theme ? #DDE1E8 : #262C38;
+    property <color> text: light-theme ? #10131A : #F3F5F9;
+    property <color> muted: light-theme ? #586174 : #9AA4B5;
+    property <color> accent-text: light-theme ? #5B4BE0 : #3DE0C2;
+
+    background: bg;
+
+    HorizontalLayout {
+        padding: 16px;
+        spacing: 16px;
+
+        Rectangle {
+            width: 208px;
+            background: surface;
+            border-width: 1px;
+            border-color: line;
+            border-radius: 20px;
+
+            VerticalLayout {
+                padding: 16px;
+                spacing: 8px;
+
+                Text {
+                    text: "AURORA";
+                    color: text;
+                    font-size: 20px;
+                    font-weight: 700;
+                }
+
+                nav-home := Rectangle {
+                    height: 44px;
+                    border-radius: 14px;
+                    background: selected-page == 0 ? raised : transparent;
+                    border-width: selected-page == 0 ? 1px : 0px;
+                    border-color: accent-text;
+                    Text { x: 12px; text: "Home"; color: text; vertical-alignment: center; }
+                    TouchArea { clicked => { selected-page = 0; } }
+                }
+                nav-library := Rectangle {
+                    height: 44px;
+                    border-radius: 14px;
+                    background: selected-page == 1 ? raised : transparent;
+                    Text { x: 12px; text: "Library"; color: text; vertical-alignment: center; }
+                    TouchArea { clicked => { selected-page = 1; } }
+                }
+                nav-editor := Rectangle {
+                    height: 44px;
+                    border-radius: 14px;
+                    background: selected-page == 2 ? raised : transparent;
+                    Text { x: 12px; text: "Editor"; color: text; vertical-alignment: center; }
+                    TouchArea { clicked => { selected-page = 2; } }
+                }
+                nav-playlists := Rectangle {
+                    height: 44px;
+                    border-radius: 14px;
+                    background: selected-page == 3 ? raised : transparent;
+                    Text { x: 12px; text: "Playlists"; color: text; vertical-alignment: center; }
+                    TouchArea { clicked => { selected-page = 3; } }
+                }
+                nav-widgets := Rectangle {
+                    height: 44px;
+                    border-radius: 14px;
+                    background: selected-page == 4 ? raised : transparent;
+                    Text { x: 12px; text: "Widgets"; color: text; vertical-alignment: center; }
+                    TouchArea { clicked => { selected-page = 4; } }
+                }
+                nav-desktop := Rectangle {
+                    height: 44px;
+                    border-radius: 14px;
+                    background: selected-page == 5 ? raised : transparent;
+                    Text { x: 12px; text: "Desktop"; color: text; vertical-alignment: center; }
+                    TouchArea { clicked => { selected-page = 5; } }
+                }
+                nav-performance := Rectangle {
+                    height: 44px;
+                    border-radius: 14px;
+                    background: selected-page == 6 ? raised : transparent;
+                    Text { x: 12px; text: "Performance"; color: text; vertical-alignment: center; }
+                    TouchArea { clicked => { selected-page = 6; } }
+                }
+                nav-settings := Rectangle {
+                    height: 44px;
+                    border-radius: 14px;
+                    background: selected-page == 7 ? raised : transparent;
+                    Text { x: 12px; text: "Settings"; color: text; vertical-alignment: center; }
+                    TouchArea { clicked => { selected-page = 7; } }
+                }
+
+                Rectangle { vertical-stretch: 1; }
+
+                Rectangle {
+                    height: 44px;
+                    border-radius: 14px;
+                    background: raised;
+                    border-width: 1px;
+                    border-color: line;
+                    Text { x: 12px; text: light-theme ? "Switch to dark" : "Switch to light"; color: text; vertical-alignment: center; }
+                    TouchArea { clicked => { light-theme = !light-theme; } }
+                }
+            }
+        }
+
+        Rectangle {
+            horizontal-stretch: 1;
+            background: surface;
+            border-width: 1px;
+            border-color: line;
+            border-radius: 20px;
+            clip: true;
+
+            VerticalLayout {
+                padding: 24px;
+                spacing: 16px;
+
+                Text {
+                    text: selected-page == 0 ? "Home"
+                        : selected-page == 1 ? "Library"
+                        : selected-page == 2 ? "Editor"
+                        : selected-page == 3 ? "Playlists"
+                        : selected-page == 4 ? "Widgets"
+                        : selected-page == 5 ? "Desktop"
+                        : selected-page == 6 ? "Performance"
+                        : "Settings";
+                    color: text;
+                    font-size: 28px;
+                    font-weight: 700;
+                }
+
+                Text {
+                    text: selected-page == 0 ? "Choose a wallpaper and control playback across every monitor."
+                        : selected-page == 1 ? "Search, tag, import and organize your wallpaper library."
+                        : selected-page == 2 ? "Preview picture, color and audio controls before applying."
+                        : selected-page == 3 ? "Build schedules and drag playlists into the right order."
+                        : selected-page == 4 ? "Browse widgets and arrange a layout on a desktop preview."
+                        : selected-page == 5 ? "Configure the top bar, taskbar, cursors and app wheel."
+                        : selected-page == 6 ? "Review live CPU, GPU and memory behavior."
+                        : "Manage themes, backups, hotkeys, accessibility and startup.";
+                    color: muted;
+                    font-size: 14px;
+                }
+
+                HorizontalLayout {
+                    spacing: 16px;
+
+                    Rectangle {
+                        horizontal-stretch: 2;
+                        height: 360px;
+                        background: raised;
+                        border-width: 1px;
+                        border-color: line;
+                        border-radius: 20px;
+
+                        VerticalLayout {
+                            padding: 16px;
+                            spacing: 12px;
+                            alignment: start;
+                            Text { text: "Monitor preview"; color: text; font-size: 16px; font-weight: 600; }
+                            Rectangle {
+                                height: 250px;
+                                border-radius: 14px;
+                                background: @linear-gradient(135deg, #0B1D2A 0%, #1C2E5A 55%, #7C6CFF 100%);
+                                Text {
+                                    text: "Aurora";
+                                    color: #F3F5F9;
+                                    font-size: 40px;
+                                    font-weight: 700;
+                                    horizontal-alignment: center;
+                                    vertical-alignment: center;
+                                }
+                            }
+                        }
+                    }
+
+                    Rectangle {
+                        horizontal-stretch: 1;
+                        height: 360px;
+                        background: raised;
+                        border-width: 1px;
+                        border-color: line;
+                        border-radius: 20px;
+
+                        VerticalLayout {
+                            padding: 16px;
+                            spacing: 12px;
+                            Text { text: "Quick controls"; color: text; font-size: 16px; font-weight: 600; }
+                            Rectangle {
+                                height: 44px;
+                                border-radius: 8px;
+                                background: @linear-gradient(90deg, #3DE0C2 0%, #7C6CFF 100%);
+                                Text { text: "Preview only"; color: #0B0D12; font-weight: 700; horizontal-alignment: center; vertical-alignment: center; }
+                            }
+                            Rectangle {
+                                height: 44px;
+                                border-radius: 8px;
+                                background: surface;
+                                border-width: 1px;
+                                border-color: line;
+                                Text { text: "M2: Playback"; color: muted; horizontal-alignment: center; vertical-alignment: center; }
+                            }
+                        }
+                    }
+                }
+
+                Rectangle { vertical-stretch: 1; }
+            }
+        }
+    }
+}

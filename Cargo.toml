@@ -1,5 +1,5 @@
 [workspace]
-members = ["crates/aurora-m0"]
+members = ["crates/aurora-m0", "crates/aurora-ui"]
 resolver = "2"
 
 [workspace.package]
