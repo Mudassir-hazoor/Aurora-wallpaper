@@ -34,3 +34,5 @@ M1: build the complete design system and clickable settings shell.
 - M1 artifact: `Aurora-M0-x64` contains `Aurora-M0.exe`, `Aurora.exe`, and `SHA256SUMS.txt`.
 - M1 status: ready for your laptop approval.
 - M2 implementation started: pure pause/crash logic and a headless host with atomic restore-record foundation.
+- M2 CI run 8 passed. The package includes `Aurora.exe`, `Aurora-M0.exe`, `Aurora-Host.exe`, and SHA-256 checksums.
+- M2 scope is foundation-only: real desktop attachment and hardware video playback are not yet implemented.
