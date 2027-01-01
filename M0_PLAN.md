@@ -26,3 +26,10 @@
 ## Approval gate
 
 M0 is complete only when CI builds the executable and you run it on the laptop.
+
+## M0 result
+
+- CI: green on GitHub Actions run 1.
+- Artifact: `Aurora-M0-x64`.
+- Local smoke executable: PASSED in the Windows desktop session.
+- Laptop checklist: awaiting your run of the downloaded executable.

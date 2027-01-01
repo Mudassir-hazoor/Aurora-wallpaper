@@ -13,7 +13,9 @@ M0: discovery and baseline
 - Rust toolchain: installed locally.
 - M0 executable: local smoke test passed; the Windows dialog opened and showed "It started successfully."
 - M0 executable format: built locally with the GNU toolchain; MSVC release build is UNTESTED locally because Visual Studio Build Tools/link.exe are not installed.
-- GitHub Actions workflow: source complete; remote CI result UNTESTED until pushed.
+- GitHub Actions workflow: passed for run 1.
+- GitHub Actions artifact: `Aurora-M0-x64` uploaded successfully.
+- Monitor setup: one detected integrated monitor; resolution, refresh rate, and external monitors remain to be confirmed by you.
 
 ## Next step
 
