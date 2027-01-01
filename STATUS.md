@@ -28,3 +28,4 @@ M1: build the complete design system and clickable settings shell.
 - Live playback, monitor application and persistent settings remain M2/M4 work.
 - Local workspace validation is blocked by missing GNU DLL tooling; CI validates the MSVC build.
 - M1 CI run 3 failed on `build.rs` using `expect`; fixed to propagate the typed build error.
+- M1 CI rerun failed because Slint rejects fixed size plus minimum size; the window now uses fixed M1 dimensions.
