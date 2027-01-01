@@ -30,3 +30,6 @@ M1: build the complete design system and clickable settings shell.
 - M1 CI run 3 failed on `build.rs` using `expect`; fixed to propagate the typed build error.
 - M1 CI rerun failed because Slint rejects fixed size plus minimum size; the window now uses fixed M1 dimensions.
 - M1 CI rerun exposed Slint-generated code to workspace `unwrap` linting; Aurora source lints remain strict and the generated module lint is isolated.
+- M1 CI run 5 passed on GitHub Actions.
+- M1 artifact: `Aurora-M0-x64` contains `Aurora-M0.exe`, `Aurora.exe`, and `SHA256SUMS.txt`.
+- M1 status: ready for your laptop approval.
