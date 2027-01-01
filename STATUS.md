@@ -29,3 +29,4 @@ M1: build the complete design system and clickable settings shell.
 - Local workspace validation is blocked by missing GNU DLL tooling; CI validates the MSVC build.
 - M1 CI run 3 failed on `build.rs` using `expect`; fixed to propagate the typed build error.
 - M1 CI rerun failed because Slint rejects fixed size plus minimum size; the window now uses fixed M1 dimensions.
+- M1 CI rerun exposed Slint-generated code to workspace `unwrap` linting; Aurora source lints remain strict and the generated module lint is isolated.

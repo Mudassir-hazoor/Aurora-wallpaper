@@ -1,4 +1,5 @@
 #![windows_subsystem = "windows"]
+#![allow(clippy::unwrap_used, clippy::expect_used)]
 
 slint::include_modules!();
 
