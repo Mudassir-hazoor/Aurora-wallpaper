@@ -1,5 +1,10 @@
 [workspace]
-members = ["crates/aurora-m0", "crates/aurora-ui"]
+members = [
+    "crates/aurora-m0",
+    "crates/aurora-ui",
+    "crates/aurora-core",
+    "crates/aurora-host",
+]
 resolver = "2"
 
 [workspace.package]

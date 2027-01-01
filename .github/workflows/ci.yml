@@ -33,17 +33,26 @@ jobs:
       - name: Build M1 UI
         run: cargo build --release --target x86_64-pc-windows-msvc --package aurora-ui
 
+      - name: Build M2 core and host
+        run: |
+          cargo test --workspace
+          cargo build --release --target x86_64-pc-windows-msvc --package aurora-host
+
       - name: Create M0 package
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force dist | Out-Null
           Copy-Item target\x86_64-pc-windows-msvc\release\aurora-m0.exe dist\Aurora-M0.exe
           Copy-Item target\x86_64-pc-windows-msvc\release\aurora-ui.exe dist\Aurora.exe
+          Copy-Item target\x86_64-pc-windows-msvc\release\aurora-host.exe dist\Aurora-Host.exe
           Get-FileHash dist\Aurora-M0.exe -Algorithm SHA256 |
             ForEach-Object { "{0}  Aurora-M0.exe" -f $_.Hash } |
             Set-Content dist\SHA256SUMS.txt
           Get-FileHash dist\Aurora.exe -Algorithm SHA256 |
             ForEach-Object { "{0}  Aurora.exe" -f $_.Hash } |
+            Add-Content dist\SHA256SUMS.txt
+          Get-FileHash dist\Aurora-Host.exe -Algorithm SHA256 |
+            ForEach-Object { "{0}  Aurora-Host.exe" -f $_.Hash } |
             Add-Content dist\SHA256SUMS.txt
 
       - name: Upload M0 artifact

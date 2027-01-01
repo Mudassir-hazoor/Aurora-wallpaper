@@ -33,3 +33,4 @@ M1: build the complete design system and clickable settings shell.
 - M1 CI run 5 passed on GitHub Actions.
 - M1 artifact: `Aurora-M0-x64` contains `Aurora-M0.exe`, `Aurora.exe`, and `SHA256SUMS.txt`.
 - M1 status: ready for your laptop approval.
+- M2 implementation started: pure pause/crash logic and a headless host with atomic restore-record foundation.
