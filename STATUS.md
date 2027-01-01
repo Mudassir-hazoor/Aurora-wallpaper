@@ -1,0 +1,20 @@
+# Aurora Status
+
+## Current milestone
+
+M0: discovery and baseline
+
+## Current state
+
+- Reference repository reviewed: README, FEATURES, CHANGELOG, and KNOWN_LIMITATIONS.
+- Local Lite Wallpaper executable: 4.0.5.
+- Local OS: Windows 11, build 26300, x64.
+- Local hardware observed: i7-8750H, 16 GB RAM, Intel UHD 630, NVIDIA GTX 1050 Ti.
+- Rust toolchain: installed locally.
+- M0 executable: local smoke test passed; the Windows dialog opened and showed "It started successfully."
+- M0 executable format: built locally with the GNU toolchain; MSVC release build is UNTESTED locally because Visual Studio Build Tools/link.exe are not installed.
+- GitHub Actions workflow: source complete; remote CI result UNTESTED until pushed.
+
+## Next step
+
+Complete M0 hardware questions, push the repository, and verify `Aurora-M0.exe` in CI.
