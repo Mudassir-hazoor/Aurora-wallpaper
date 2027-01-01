@@ -1,3 +1,4 @@
-fn main() {
-    slint_build::compile("ui/app.slint").expect("Aurora UI should compile");
+fn main() -> Result<(), Box<dyn std::error::Error>> {
+    slint_build::compile("ui/app.slint")?;
+    Ok(())
 }
